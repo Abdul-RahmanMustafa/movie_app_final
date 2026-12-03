@@ -1,0 +1,13 @@
+# The Gradle wrapper is intentionally committed so fresh clones can build.
+/.gradle
+/.kotlin
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Remember to never publicly share your keystore.
+# See https://flutter.dev/to/reference-keystore
+key.properties
+**/*.keystore
+**/*.jks
